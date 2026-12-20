@@ -1,0 +1,16 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "description": "Solution for lab 8 \"web-server programming\" college subject",
+  "license": "ISC",
+  "author": "kelianor",
+  "type": "module",
+  "main": "./src/index.js",
+  "scripts": {
+    "start": "node ./src/index.js"
+  },
+  "private": "true",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
